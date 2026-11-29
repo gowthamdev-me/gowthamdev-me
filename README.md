@@ -1,15 +1,16 @@
 <!-- Animated Top Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=180&section=header&text=Gowtham&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=180&section=header&text=Gowtham&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18" />
 
 <div align="center">
 
 <!-- Animated Typing Effect -->
-<a href="https://github.com/gowthamdev-me">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;React+%2B+TypeScript+%2B+Tailwind+CSS;Node.js+%2B+Express+%2B+PostgreSQL;Creator+of+EduVault+Award+System" alt="Typing SVG" />
+<a href="https://www.gowthamdev.me/">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Next.js+%2B+React+%2B+TypeScript;Node.js+%2B+Express+%2B+PostgreSQL;Portfolio%3A+gowthamdev.me" alt="Typing SVG" />
 </a>
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-gowthamdev.me-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://www.gowthamdev.me/)
 [![GitHub](https://img.shields.io/badge/GitHub-gowthamdev--me-181717?style=for-the-badge&logo=github)](https://github.com/gowthamdev-me)
 [![Email](https://img.shields.io/badge/Email-ggowtham92089%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ggowtham92089@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=gowthamdev-me&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS)
@@ -19,9 +20,10 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Building full-stack web applications with **React, TypeScript, Node.js, and PostgreSQL**
+- 🌐 Portfolio: **[www.gowthamdev.me](https://www.gowthamdev.me/)**
+- 🔭 Building full-stack web applications with **Next.js, React, TypeScript, Node.js, and PostgreSQL**
 - 🎨 Focused on clean, responsive UI design and role-based workflows
-- 🏆 Worked Project: **[EduVault – Best Student Award System](https://github.com/gowthamdev-me/Best-Student-Award)**
+- 🏆 Worked Projects: **[Best-Student-Award](https://github.com/gowthamdev-me/Best-Student-Award)** & **[gowthamdev.me](https://github.com/gowthamdev-me/gowthamdev.me)**
 
 ---
 
@@ -29,6 +31,7 @@
 
 <div align="center">
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -42,12 +45,16 @@
 
 ---
 
-### 📌 Worked Project
+### 📌 Worked Projects
 
-#### [EduVault – Best Student Award System](https://github.com/gowthamdev-me/Best-Student-Award)
+#### 1. [EduVault – Best Student Award System](https://github.com/gowthamdev-me/Best-Student-Award)
 A full-stack institutional portal for managing student award nominations, HoD verification, interview scheduling, scoring, and winner selection.
 - **Role-Based Portals:** Admin, HoD, Principal, and Student dashboards
 - **Tech Stack:** React, TypeScript, Tailwind CSS, Node.js, Express, PostgreSQL
+
+#### 2. [Web Developer Portfolio (`gowthamdev.me`)](https://github.com/gowthamdev-me/gowthamdev.me) — [Live Site](https://www.gowthamdev.me/)
+Personal developer portfolio showcasing projects, skills, and experience.
+- **Tech Stack:** Next.js, React, TypeScript, Tailwind CSS
 
 ---
 
