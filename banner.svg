@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="100%" height="210">
+  <defs>
+    <filter id="redGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070709" />
+      <stop offset="100%" stop-color="#111318" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF003C" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#FF003C" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="210" rx="12" fill="url(#bgGrad)" />
+  <g>
+    <path d="M1344 0V688C1381 725 1414 765 1443 808L1289 933L1226 856C1220 848 1210 837 1195 822C1121 755 1018 721 885 721H785V520H885C975 520 1059 534 1138 561V206H669C606 206 551 229 506 275C460 320 437 375 437 440V1125H1291V1331H65V1125H232V440C232 359 252 286 291 219C330 152 383 99 450 60C516 20 589 0 669 0Z" fill="#FF003C" filter="url(#redGlow)" transform="translate(255.76,117.15) scale(0.04492,-0.04492)" />
+    <path d="M992 0V884H65V0ZM798 195H258V690H798Z" fill="#FFFFFF" transform="translate(323.50,117.15) scale(0.04492,-0.04492)" />
+    <path d="M1339 0V884H1145V195H972C924 195 883 212 850 246C816 280 799 321 799 369V757H605V369C604 320 587 278 554 245C521 212 480 195 432 195H258V884H65V0H432C536 0 626 40 702 120C778 40 868 0 972 0Z" fill="#FFFFFF" transform="translate(370.98,117.15) scale(0.04492,-0.04492)" />
+    <path d="M498 -226 609 -68 530 -12C497 9 469 35 446 66C421 105 408 156 408 221V690H803V884H408V1179H214V884H50V690H214V221C214 46 282 -84 418 -171Z" fill="#FFFFFF" transform="translate(434.05,117.15) scale(0.04492,-0.04492)" />
+    <path d="M136 -281 159 -265C217 -225 258 -194 282 -173C373 -90 419 23 419 166V690H923V-2H1117V884H419V1356H225V884H38V690H225V166C225 120 220 83 210 55C199 27 185 4 167 -15C148 -34 127 -51 104 -66L25 -122Z" fill="#FFFFFF" transform="translate(473.04,117.15) scale(0.04492,-0.04492)" />
+    <path d="M956 0V884H115V691H763V586H345C268 586 202 559 147 504C92 449 65 382 65 305V0H691V195H258V305C258 329 267 350 284 367C301 384 321 392 345 392H763V0Z" fill="#FFFFFF" transform="translate(526.14,117.15) scale(0.04492,-0.04492)" />
+    <path d="M717 -224C786 -178 834 -142 863 -116C954 -33 1000 80 1000 223V690H1349V0H1543V884H447V993H253V884H65V690H253V286C253 261 244 240 226 222C208 204 187 195 162 195H65V0H162C240 0 307 28 363 84C419 140 447 207 447 286V690H807V223C807 176 802 139 791 111C780 83 766 60 748 42C729 23 708 6 685 -10L606 -66Z" fill="#FFFFFF" transform="translate(572.01,117.15) scale(0.04492,-0.04492)" />
+  </g>
+  <text x="450" y="178" text-anchor="middle" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="500" letter-spacing="3">
+    FULL-STACK WEB DEVELOPER
+  </text>
+  <rect x="0" y="206" width="900" height="4" fill="url(#accentGrad)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite" />
+  </rect>
+</svg>

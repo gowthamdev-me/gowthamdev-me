@@ -1,11 +1,11 @@
-<!-- Animated Top Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:2563eb&height=180&section=header&text=Gowtham&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18" />
+<!-- Custom Japan Daisuki Font Banner -->
+<img width="100%" src="./banner.svg" alt="Gowtham - Full-Stack Web Developer" />
 
 <div align="center">
 
 <!-- Animated Typing Effect -->
 <a href="https://www.gowthamdev.me/">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Next.js+%2B+React+%2B+TypeScript;Node.js+%2B+Express+%2B+PostgreSQL;Portfolio%3A+gowthamdev.me" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=FF003C&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Next.js+%2B+React+%2B+TypeScript;Node.js+%2B+Express+%2B+PostgreSQL;Portfolio%3A+gowthamdev.me" alt="Typing SVG" />
 </a>
 
 <br/>
